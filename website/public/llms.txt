@@ -1,0 +1,2 @@
+## Pages
+- [MoonSense - Hunt the Next Moonshot with Precision](/): AI-powered ERC20 discovery platform for early adopters. Scan ERC20s in real time with our powerful token radar.
